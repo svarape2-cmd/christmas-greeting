@@ -24,9 +24,9 @@
       display: flex;
       flex-direction: column;
       justify-content: space-between;
+      padding-bottom: 120px;
     }
 
-    /* Stars & Aurora */
     .sky-bg {
       position: fixed;
       inset: 0;
@@ -64,7 +64,6 @@
       box-shadow: 0 0 45px rgba(253, 230, 138, 0.55), 0 0 90px rgba(253, 230, 138, 0.25);
     }
 
-    /* Snow Canvas */
     #snowCanvas {
       position: fixed;
       inset: 0;
@@ -75,7 +74,7 @@
     /* Santa Sleigh & Trailing Banner Animation */
     .santa-track {
       position: fixed;
-      top: 11%;
+      top: 10%;
       left: 0;
       width: 100%;
       z-index: 4;
@@ -92,12 +91,8 @@
     }
 
     @keyframes flyAcross {
-      0% {
-        transform: translateX(-110%);
-      }
-      100% {
-        transform: translateX(115vw);
-      }
+      0% { transform: translateX(-110%); }
+      100% { transform: translateX(115vw); }
     }
 
     @keyframes sleighBob {
@@ -105,7 +100,6 @@
       50% { margin-top: -14px; }
     }
 
-    /* Trailing Name Banner behind Santa */
     .banner-wrapper {
       display: flex;
       align-items: center;
@@ -118,7 +112,6 @@
       border: 2px solid #fbbf24;
       border-radius: 12px;
       padding: 8px 26px;
-      position: relative;
       box-shadow: inset 0 0 15px rgba(251, 191, 36, 0.4);
       animation: bannerWave 1.8s ease-in-out infinite alternate;
       transform-origin: right center;
@@ -129,15 +122,8 @@
       100% { transform: skewY(1.5deg) rotate(0.8deg); }
     }
 
-    .sky-banner::before {
-      content: "✨";
-      margin-right: 8px;
-    }
-
-    .sky-banner::after {
-      content: "✨";
-      margin-left: 8px;
-    }
+    .sky-banner::before { content: "✨"; margin-right: 8px; }
+    .sky-banner::after { content: "✨"; margin-left: 8px; }
 
     .banner-text {
       font-family: 'Cinzel Decorative', cursive;
@@ -191,43 +177,37 @@
     .tree-container {
       position: absolute;
       bottom: 42px;
-      left: 7%;
-      width: 190px;
-      height: 250px;
+      left: 6%;
+      width: 180px;
+      height: 240px;
       filter: drop-shadow(0 12px 20px rgba(0, 0, 0, 0.45));
     }
 
-    .ornament-blink {
-      animation: twinkle 1.6s ease-in-out infinite alternate;
-    }
-
-    .ornament-blink-2 {
-      animation: twinkle 2.1s ease-in-out infinite alternate-reverse;
-    }
+    .ornament-blink { animation: twinkle 1.6s ease-in-out infinite alternate; }
+    .ornament-blink-2 { animation: twinkle 2.1s ease-in-out infinite alternate-reverse; }
 
     @keyframes twinkle {
       0% { opacity: 0.45; transform: scale(0.92); }
       100% { opacity: 1; transform: scale(1.12); }
     }
 
-    /* Main Card Container */
+    /* Main Card & Name Change Box */
     .main-wrapper {
       position: relative;
       z-index: 10;
       max-width: 540px;
       width: 92%;
-      margin: auto;
-      padding: 24px 0;
+      margin: 110px auto 24px;
     }
 
     .glass-card {
-      background: rgba(15, 23, 42, 0.62);
+      background: rgba(15, 23, 42, 0.72);
       backdrop-filter: blur(16px);
       -webkit-backdrop-filter: blur(16px);
-      border: 1px solid rgba(255, 255, 255, 0.16);
+      border: 1px solid rgba(255, 255, 255, 0.18);
       border-radius: 24px;
-      padding: 28px 26px;
-      box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.65),
+      padding: 26px 24px;
+      box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.7),
                   inset 0 1px 1px rgba(255, 255, 255, 0.2);
       text-align: center;
     }
@@ -236,19 +216,19 @@
       display: inline-block;
       padding: 5px 14px;
       border-radius: 999px;
-      background: rgba(220, 38, 38, 0.25);
-      border: 1px solid rgba(248, 113, 113, 0.45);
+      background: rgba(220, 38, 38, 0.28);
+      border: 1px solid rgba(248, 113, 113, 0.5);
       color: #fecaca;
-      font-size: 0.78rem;
+      font-size: 0.76rem;
       font-weight: 600;
       letter-spacing: 0.08em;
       text-transform: uppercase;
-      margin-bottom: 10px;
+      margin-bottom: 8px;
     }
 
     .title {
       font-family: 'Great Vibes', cursive;
-      font-size: clamp(2.8rem, 6vw, 3.8rem);
+      font-size: clamp(2.6rem, 6vw, 3.6rem);
       color: #fde047;
       text-shadow: 0 4px 18px rgba(250, 204, 21, 0.45);
       line-height: 1.1;
@@ -257,106 +237,106 @@
 
     .recipient-display {
       font-family: 'Cinzel Decorative', cursive;
-      font-size: clamp(1.35rem, 3.5vw, 1.95rem);
+      font-size: clamp(1.3rem, 3.5vw, 1.9rem);
       font-weight: 900;
       color: #ffffff;
-      margin-bottom: 14px;
+      margin-bottom: 12px;
       word-break: break-word;
       text-shadow: 0 2px 10px rgba(56, 189, 248, 0.5);
     }
 
     .wish-message {
-      font-size: 0.96rem;
-      line-height: 1.6;
+      font-size: 0.94rem;
+      line-height: 1.55;
       color: #e2e8f0;
-      margin-bottom: 22px;
-      padding: 0 8px;
+      margin-bottom: 18px;
     }
 
-    .controls {
-      display: flex;
-      flex-direction: column;
-      gap: 12px;
+    /* Prominent Name Change Box */
+    .name-dialog-box {
+      background: rgba(30, 41, 59, 0.88);
+      border: 1.5px solid rgba(251, 191, 36, 0.55);
+      border-radius: 18px;
+      padding: 16px;
       text-align: left;
+      box-shadow: 0 10px 25px rgba(0, 0, 0, 0.35);
     }
 
-    .input-group label {
-      display: block;
-      font-size: 0.78rem;
-      font-weight: 600;
-      color: #cbd5e1;
-      margin-bottom: 5px;
+    .name-dialog-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 10px;
+      font-size: 0.84rem;
+      font-weight: 700;
+      color: #fde047;
+      letter-spacing: 0.04em;
       text-transform: uppercase;
-      letter-spacing: 0.05em;
     }
 
     .input-row {
       display: flex;
       gap: 8px;
+      margin-bottom: 12px;
     }
 
     input[type="text"] {
       flex: 1;
       padding: 11px 14px;
       border-radius: 12px;
-      border: 1px solid rgba(255, 255, 255, 0.2);
-      background: rgba(15, 23, 42, 0.75);
+      border: 1px solid rgba(255, 255, 255, 0.25);
+      background: rgba(15, 23, 42, 0.9);
       color: #ffffff;
       font-size: 0.95rem;
       font-family: inherit;
       outline: none;
-      transition: border-color 0.2s, box-shadow 0.2s;
     }
 
     input[type="text"]:focus {
       border-color: #fbbf24;
-      box-shadow: 0 0 0 3px rgba(251, 191, 36, 0.2);
+      box-shadow: 0 0 0 3px rgba(251, 191, 36, 0.25);
+    }
+
+    .btn-apply {
+      padding: 11px 16px;
+      border-radius: 12px;
+      border: none;
+      background: linear-gradient(135deg, #f59e0b, #d97706);
+      color: #0f172a;
+      font-weight: 700;
+      font-size: 0.88rem;
+      cursor: pointer;
     }
 
     .btn-row {
       display: grid;
       grid-template-columns: 1fr 1fr;
       gap: 10px;
-      margin-top: 4px;
     }
 
-    button {
-      padding: 11px 16px;
+    button.action-btn {
+      padding: 10px 14px;
       border-radius: 12px;
       border: none;
       font-family: inherit;
-      font-size: 0.9rem;
+      font-size: 0.88rem;
       font-weight: 600;
       cursor: pointer;
-      transition: transform 0.15s, opacity 0.2s, box-shadow 0.2s;
       display: inline-flex;
       align-items: center;
       justify-content: center;
       gap: 6px;
     }
 
-    button:active {
-      transform: scale(0.97);
-    }
-
     .btn-primary {
       background: linear-gradient(135deg, #dc2626, #b91c1c);
       color: #ffffff;
-      box-shadow: 0 8px 20px -4px rgba(220, 38, 38, 0.55);
-    }
-
-    .btn-primary:hover {
-      opacity: 0.95;
     }
 
     .btn-secondary {
-      background: rgba(255, 255, 255, 0.12);
+      background: rgba(255, 255, 255, 0.14);
       color: #ffffff;
-      border: 1px solid rgba(255, 255, 255, 0.2);
-    }
-
-    .btn-secondary:hover {
-      background: rgba(255, 255, 255, 0.2);
+      border: 1px solid rgba(255, 255, 255, 0.22);
     }
 
     .toast {
@@ -370,19 +350,16 @@
 
     @media (max-width: 600px) {
       .tree-container {
-        width: 130px;
-        height: 175px;
+        width: 115px;
+        height: 155px;
         left: 2%;
         bottom: 35px;
       }
       .moon {
-        width: 60px;
-        height: 60px;
+        width: 58px;
+        height: 58px;
         top: 5%;
-        right: 7%;
-      }
-      .glass-card {
-        padding: 22px 18px;
+        right: 6%;
       }
       .btn-row {
         grid-template-columns: 1fr;
@@ -392,19 +369,15 @@
 </head>
 <body>
 
-  <!-- Sky & Aurora -->
   <div class="sky-bg" id="skyBg">
     <div class="aurora"></div>
     <div class="moon"></div>
   </div>
 
-  <!-- Falling Snow -->
   <canvas id="snowCanvas"></canvas>
 
-  <!-- Flying Santa Sleigh with Trailing Custom Name Banner -->
   <div class="santa-track">
     <div class="santa-rig">
-      <!-- Trailing Name Banner (Left of Sleigh so it trails behind as Santa flies right) -->
       <div class="banner-wrapper">
         <div class="sky-banner">
           <span class="banner-text" id="bannerNameText">Merry Christmas, Friend!</span>
@@ -412,72 +385,220 @@
         <div class="tow-rope"></div>
       </div>
 
-      <!-- Santa Sleigh + Reindeer SVG -->
       <svg width="290" height="82" viewBox="0 0 290 82" fill="none" xmlns="http://www.w3.org/2000/svg">
-        <!-- Reins -->
         <path d="M98 46 Q 145 55, 215 44" stroke="#fbbf24" stroke-width="1.6" stroke-dasharray="3 2"/>
-        <!-- Sleigh Runners -->
         <path d="M12 68 Q 55 72, 96 66 Q 108 64, 112 56" stroke="#fbbf24" stroke-width="3.5" stroke-linecap="round"/>
         <path d="M30 68 L30 58 M78 67 L78 58" stroke="#fbbf24" stroke-width="3"/>
-        <!-- Sleigh Body -->
         <path d="M16 40 C16 58, 32 62, 62 62 L92 62 C102 62, 106 50, 98 44 L78 44 C72 52, 46 52, 36 38 Z" fill="#dc2626" stroke="#fbbf24" stroke-width="2"/>
-        <!-- Gift Sack -->
         <circle cx="34" cy="36" r="13" fill="#92400e"/>
         <rect x="42" y="25" width="11" height="11" rx="2" fill="#10b981"/>
         <rect x="26" y="22" width="10" height="10" rx="2" fill="#3b82f6"/>
-        <!-- Santa -->
         <circle cx="66" cy="34" r="10" fill="#dc2626"/>
         <circle cx="67" cy="22" r="6.5" fill="#fed7aa"/>
-        <!-- Santa Beard -->
         <path d="M63 23 C63 30, 74 30, 73 23 Z" fill="#ffffff"/>
-        <!-- Santa Hat -->
         <path d="M61 19 L67 9 L73 19 Z" fill="#dc2626"/>
         <circle cx="67" cy="9" r="2.5" fill="#ffffff"/>
 
-        <!-- Reindeer 1 (Back) -->
         <g transform="translate(145, 22)">
           <ellipse cx="22" cy="24" rx="14" ry="7" fill="#92400e"/>
           <circle cx="35" cy="14" r="5.5" fill="#92400e"/>
-          <!-- Antlers -->
           <path d="M34 9 L31 2 M36 9 L39 2" stroke="#fde68a" stroke-width="1.6" stroke-linecap="round"/>
-          <!-- Legs -->
           <path d="M12 29 L6 39 M18 30 L15 40 M28 29 L34 39 M32 28 L39 36" stroke="#78350f" stroke-width="2.5" stroke-linecap="round"/>
         </g>
 
-        <!-- Reindeer 2 (Rudolph Front) -->
         <g transform="translate(210, 18)">
           <ellipse cx="22" cy="24" rx="15" ry="7.5" fill="#b45309"/>
           <circle cx="36" cy="14" r="6" fill="#b45309"/>
-          <!-- Glowing Red Nose -->
           <circle cx="42" cy="14" r="3" fill="#ef4444"/>
           <circle cx="42" cy="14" r="6" fill="#ef4444" opacity="0.4"/>
-          <!-- Antlers -->
           <path d="M34 8 L30 1 M37 8 L41 1" stroke="#fde68a" stroke-width="1.8" stroke-linecap="round"/>
-          <!-- Legs -->
           <path d="M11 29 L5 39 M18 30 L14 41 M29 29 L36 39 M33 28 L41 36" stroke="#92400e" stroke-width="2.6" stroke-linecap="round"/>
         </g>
       </svg>
     </div>
   </div>
 
-  <!-- Snowy Ground & Decorated Christmas Tree -->
   <div class="ground-scene">
     <div class="hill-back"></div>
     <div class="hill-front"></div>
 
-    <!-- Christmas Tree SVG -->
     <svg class="tree-container" viewBox="0 0 200 260" fill="none" xmlns="http://www.w3.org/2000/svg">
-      <!-- Trunk -->
       <rect x="86" y="210" width="28" height="36" rx="4" fill="#78350f"/>
-      <!-- Tree Foliage Layers -->
       <polygon points="100,22 45,98 155,98" fill="#15803d"/>
       <polygon points="100,68 32,155 168,155" fill="#166534"/>
       <polygon points="100,118 20,215 180,215" fill="#14532d"/>
-      <!-- Star Topper -->
       <polygon points="100,4 105,16 118,16 108,24 112,36 100,28 88,36 92,24 82,16 95,16" fill="#fde047"/>
-      <!-- Glowing Ornaments -->
       <circle class="ornament-blink" cx="85" cy="78" r="5" fill="#ef4444"/>
       <circle class="ornament-blink-2" cx="116" cy="84" r="5" fill="#38bdf8"/>
       <circle class="ornament-blink" cx="72" cy="132" r="6" fill="#fbbf24"/>
       <circle class="ornament-blink-2" cx="104" cy="124" r="5.5" fill="#f472b6"/>
       <circle class="ornament-blink" cx="132" cy="140" r="6" fill="#ef4444"/>
+      <circle class="ornament-blink-2" cx="56" cy="188" r="6.5" fill="#38bdf8"/>
+      <circle class="ornament-blink" cx="92" cy="176" r="6" fill="#fde047"/>
+      <circle class="ornament-blink-2" cx="126" cy="192" r="6.5" fill="#a855f7"/>
+      <circle class="ornament-blink" cx="150" cy="182" r="5.5" fill="#fbbf24"/>
+      <rect x="42" y="226" width="26" height="20" rx="3" fill="#dc2626"/>
+      <rect x="53" y="226" width="4" height="20" fill="#fde047"/>
+      <rect x="128" y="224" width="30" height="22" rx="3" fill="#2563eb"/>
+      <rect x="141" y="224" width="4" height="22" fill="#ffffff"/>
+    </svg>
+  </div>
+
+  <main class="main-wrapper">
+    <div class="glass-card">
+      <span class="badge">Season's Greetings</span>
+      <h1 class="title">Merry Christmas</h1>
+      <div class="recipient-display" id="cardNameDisplay">Friend</div>
+      <p class="wish-message">
+        May your home be filled with warmth, joy, and sparkling holiday magic.
+      </p>
+
+      <!-- Name Change Box -->
+      <div class="name-dialog-box" role="region" aria-label="Change Name Box">
+        <div class="name-dialog-header">
+          <span>✏️ Change Name (Banner & Card)</span>
+        </div>
+        <div class="input-row">
+          <input type="text" id="nameInput" placeholder="Enter new name (e.g. RDX)" maxlength="28" />
+          <button type="button" class="btn-apply" id="applyNameBtn">Update</button>
+        </div>
+        <div class="btn-row">
+          <button type="button" class="action-btn btn-primary" id="copyLinkBtn">
+            🔗 Copy Shareable Link
+          </button>
+          <button type="button" class="action-btn btn-secondary" id="toggleSnowBtn">
+            ❄️ Snow: Heavy
+          </button>
+        </div>
+      </div>
+
+      <div class="toast" id="toastMsg"></div>
+    </div>
+  </main>
+
+  <script>
+    const nameInput = document.getElementById('nameInput');
+    const applyNameBtn = document.getElementById('applyNameBtn');
+    const cardNameDisplay = document.getElementById('cardNameDisplay');
+    const bannerNameText = document.getElementById('bannerNameText');
+    const copyLinkBtn = document.getElementById('copyLinkBtn');
+    const toggleSnowBtn = document.getElementById('toggleSnowBtn');
+    const toastMsg = document.getElementById('toastMsg');
+
+    function applyName(rawName) {
+      const cleanName = (rawName || '').trim() || 'Friend';
+      cardNameDisplay.textContent = cleanName;
+      bannerNameText.textContent = `Merry Christmas, ${cleanName}!`;
+
+      const url = new URL(window.location.href);
+      if ((rawName || '').trim()) {
+        url.searchParams.set('name', cleanName);
+      } else {
+        url.searchParams.delete('name');
+      }
+      window.history.replaceState({}, '', url);
+    }
+
+    const urlParams = new URLSearchParams(window.location.search);
+    const initialName = urlParams.get('name');
+    if (initialName) {
+      nameInput.value = initialName;
+      applyName(initialName);
+    }
+
+    nameInput.addEventListener('input', (e) => applyName(e.target.value));
+    applyNameBtn.addEventListener('click', () => {
+      applyName(nameInput.value);
+      showToast('Name updated on banner & card!');
+    });
+
+    copyLinkBtn.addEventListener('click', async () => {
+      const currentName = nameInput.value.trim() || 'Friend';
+      const shareUrl = new URL(window.location.href);
+      shareUrl.searchParams.set('name', currentName);
+      try {
+        await navigator.clipboard.writeText(shareUrl.toString());
+        showToast('Shareable link copied!');
+      } catch (err) {
+        showToast('Copy link from address bar: ' + shareUrl.toString());
+      }
+    });
+
+    function showToast(msg) {
+      toastMsg.textContent = msg;
+      setTimeout(() => { toastMsg.textContent = ''; }, 3500);
+    }
+
+    const skyBg = document.getElementById('skyBg');
+    for (let i = 0; i < 65; i++) {
+      const star = document.createElement('div');
+      const size = Math.random() * 2.5 + 1;
+      star.style.position = 'absolute';
+      star.style.width = size + 'px';
+      star.style.height = size + 'px';
+      star.style.borderRadius = '50%';
+      star.style.background = '#ffffff';
+      star.style.top = Math.random() * 65 + '%';
+      star.style.left = Math.random() * 100 + '%';
+      star.style.opacity = (Math.random() * 0.7 + 0.2).toFixed(2);
+      skyBg.appendChild(star);
+    }
+
+    const canvas = document.getElementById('snowCanvas');
+    const ctx = canvas.getContext('2d');
+    let width = (canvas.width = window.innerWidth);
+    let height = (canvas.height = window.innerHeight);
+
+    window.addEventListener('resize', () => {
+      width = canvas.width = window.innerWidth;
+      height = canvas.height = window.innerHeight;
+    });
+
+    let snowModeIndex = 0;
+    const snowModes = [
+      { label: '❄️ Snow: Heavy', count: 140 },
+      { label: '🌨️ Snow: Blizzard', count: 260 },
+      { label: '✨ Snow: Gentle', count: 55 }
+    ];
+
+    let flakes = [];
+    function initFlakes(count) {
+      flakes = Array.from({ length: count }, () => ({
+        x: Math.random() * width,
+        y: Math.random() * height,
+        r: Math.random() * 3.2 + 1.2,
+        speedY: Math.random() * 1.6 + 0.6,
+        speedX: Math.random() * 0.8 - 0.4,
+        opacity: Math.random() * 0.65 + 0.3
+      }));
+    }
+    initFlakes(snowModes[0].count);
+
+    toggleSnowBtn.addEventListener('click', () => {
+      snowModeIndex = (snowModeIndex + 1) % snowModes.length;
+      const mode = snowModes[snowModeIndex];
+      toggleSnowBtn.textContent = mode.label;
+      initFlakes(mode.count);
+    });
+
+    function animateSnow() {
+      ctx.clearRect(0, 0, width, height);
+      for (const f of flakes) {
+        ctx.beginPath();
+        ctx.arc(f.x, f.y, f.r, 0, Math.PI * 2);
+        ctx.fillStyle = `rgba(255, 255, 255, ${f.opacity})`;
+        ctx.fill();
+
+        f.y += f.speedY;
+        f.x += f.speedX + Math.sin(f.y * 0.01) * 0.3;
+
+        if (f.y > height) { f.y = -5; f.x = Math.random() * width; }
+        if (f.x > width) f.x = 0;
+        if (f.x < 0) f.x = width;
+      }
+      requestAnimationFrame(animateSnow);
+    }
+    animateSnow();
+  </script>
+</body>
+</html>
